@@ -8,10 +8,10 @@ Route::get('/', function () {
     return [
         'country' => 'Netherlands',
         'working_on' => ['undefined'],
-        'learning' => ['Javascript','Node.js','React', 'PHP', 'Laravel'],
+        'learning' => ['Javascript','Node.js','React', 'Typescript', 'Python'],
         'tools' => ['MySQL', 'Nginx', 'Docker'],
         'discord' => [
-            'tag' => 'finniedj.exe#9075',
+            'tag' => 'f1nn.exe',
             'server' => null,
         ],
     ];
